@@ -13,6 +13,7 @@ Eric Smith (Yours truly)
 Blaz Pocrnja (pronounced Blahge, like the Belagio casino but without the e and the io)
 
 Hugh.. something (His last name might be Boi. His sister knows his last name)
+Craig! Its Craig. I found out when sending out that email. Unless of course I sent it to the wrong person.
 
 Julie Wang (I don't have a joke handy, but you looked good in your glasses. We, mostly Blaz, weren't acting weird)
 
